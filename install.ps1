@@ -1,6 +1,6 @@
 
 Write-Host "Downloading AluPerf..." -ForegroundColor Cyan
-$repo = "https://github.com/YOUR_USERNAME/aluperf/raw/main"
+$repo = "https://github.com/rameshjesani917-arch/aluperf/raw/main"
 
 # Download EXE
 Invoke-WebRequest "$repo/app/AluPerf.exe" -OutFile "$PSScriptRoot\AluPerf.exe"
